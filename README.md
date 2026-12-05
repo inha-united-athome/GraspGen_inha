@@ -1,3 +1,5 @@
+> **Inha-United fork.** This fork of [NVlabs/GraspGen](https://github.com/NVlabs/GraspGen) adds a ROS 2 grasp inference node for the dual-arm RB-Y1 used in RoboCup@Home: see [`scripts_RBY1/`](scripts_RBY1/README.md) for parameters and usage. The rest of this README is the upstream documentation. License: upstream terms in [LICENSE](LICENSE) and [LICENSE_ASSETS.md](LICENSE_ASSETS.md).
+
 <!-- <img src="fig/cover.png" width="1000" height="250" title="readme1">  -->
 
 <div align="center">
